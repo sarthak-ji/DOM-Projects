@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+body {
+    background-image: url("public/RR_car.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+:root {
+    --x: 786px;
+    --y: 354px
+}
+
+/* 
+    - linear gradient
+    - Radial gradient 
+    - Conic gradient (advanced CSS)
+*/
+
+.box {
+    height: 100%;
+    width: 100%;
+    /* background: linear-gradient(in oklab to right, white, red, purple); */
+    background: radial-gradient(400px at var(--x) var(--y), #ffffff1a 0%, #000000f2 40%);
+}
